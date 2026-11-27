@@ -1,5 +1,7 @@
 # Holdt Macintosh Restoration
 
+![Apple Macintosh SE with its keyboard and a brown cap](photos/macintosh-se.png)
+
 Repository name: `holdt-macintosh`.
 
 This repository tracks the restoration of Willoughby's grandfather's Apple Macintosh SE and the plan to turn it into a preserved, reversible clock appliance.
@@ -65,7 +67,7 @@ The target result is a Macintosh SE that:
 4. `docs/preservation-plan.md`: order of operations for saving the original files.
 5. `docs/clock-appliance-plan.md`: design for the eventual clock setup.
 6. `logs/`: dated restoration notes.
-7. `photos/`: photo index only. Do not commit private disk images here.
+7. `photos/`: project photos and photo index. Do not commit private disk images here.
 
 ## Data Handling Rule
 
