@@ -1,10 +1,14 @@
-# Holdt Macintosh Restoration
+# Holdt Macintosh restoration
 
 ![Apple Macintosh SE with its keyboard and a brown cap](photos/macintosh-se.png)
 
 Repository name: `holdt-macintosh`.
 
-This repository tracks the restoration of Willoughby's grandfather's Apple Macintosh SE and the plan to turn it into a preserved, reversible clock appliance.
+This repository follows the restoration of Terry Holdt’s Apple Macintosh SE and a separate clock project.
+
+- [Preservation](preservation/README.md) covers Terry’s machine and the original internal disk.
+- [Clock project](clock/README.md) covers the clock on a separate external boot image.
+- [Restoration log](logs/README.md) records the work on both.
 
 ## Namesake
 
@@ -59,16 +63,10 @@ The target result is a Macintosh SE that:
 4. Avoids static Cathode Ray Tube burn in by moving or inverting the clock display.
 5. Can be updated from a modern Mac through disk images first, and possibly live networking later.
 
-## Repository Layout
+## Project photos
 
-1. `docs/current-status.md`: known facts and open questions.
-2. `docs/hardware-inventory.md`: machine, ports, missing parts, and photos to collect.
-3. `docs/shopping-list.md`: parts to buy or borrow.
-4. `docs/preservation-plan.md`: order of operations for saving the original files.
-5. `docs/clock-appliance-plan.md`: design for the eventual clock setup.
-6. `logs/`: dated restoration notes.
-7. `photos/`: project photos and photo index. Do not commit private disk images here.
+See the [photo index](photos/README.md) for photos of the original machine.
 
-## Data Handling Rule
+## Data handling
 
 Do not commit full disk images or personal files from the original Macintosh to GitHub by default. Store them locally and back them up separately. If any small screenshots or directory listings are useful, review them before committing.
