@@ -2,7 +2,7 @@
 
 ![Apple Macintosh SE with its keyboard and a brown cap](photos/macintosh-se.png)
 
-Repository name: `holdt-macintosh`.
+The repository is named `hacintosh`. The H stands for Holdt.
 
 This repository follows the restoration of Terry Holdt’s Apple Macintosh SE and a separate clock project.
 
